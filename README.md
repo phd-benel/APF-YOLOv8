@@ -16,7 +16,9 @@ https://github.com/phd-benel/MPID
 
 ### Model Architecture
 
-The architecture of the enhanced YOLOv8 model will be upload soon. This is to protect the integrity of the contributions made in this research.
+<img width="1713" height="1144" alt="image" src="https://github.com/user-attachments/assets/9a709cea-ec00-432d-8bf8-3a57e3832784" />
+
+<img width="1713" height="1144" alt="image" src="https://github.com/user-attachments/assets/407ceabf-3066-45b6-a170-b49a004059f0" />
 
 ### Experimental settings
 The experimental settings can be found at the following links from the ClearML MLOPS platform : 
@@ -36,10 +38,12 @@ https://app.clear.ml/projects/0625a3d38e554e7a84e20e37b3240f4b/experiments/c4b91
 
 
 ### Code
-The source code for the enhanced YOLOv8 model will be made publicly available upon acceptance of the paper . This is to protect the integrity of the contributions made in this research.
+
+TODO
 
 ### Citation
-The paper is currently under review for publication in **F1000Research**. Once accepted, please cite the paper using the following format (to be updated).
+
+Aitelhaj R, Benelmostafa BE and Medromi H. APF-YOLOV8: Enhancing Multiscale Detection and Intra-Class Variance Handling for UAV-Based Insulator Power Line Inspections [version 2; peer review: 2 approved]. F1000Research 2025, 14:141 (https://doi.org/10.12688/f1000research.160650.2)
 
 ### License
 This project is licensed under the **CC BY 4.0 **. Please refer to the `LICENSE.md` file for detailed information.
