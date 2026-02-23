@@ -2,7 +2,7 @@
 
 Hy, Peace be upon you,
 
-This repository contains the source code for the paper, **"APF-YOLOV8: Enhancing Multiscale Detection and Intra-Class Variance Handling for UAV-Based Insulator Power Line Inspections"**, submitted to **F1000Research** on January 02, 2025. 
+This repository contains the source code for the paper, **"APF-YOLOV8: Enhancing Multiscale Detection and Intra-Class Variance Handling for UAV-Based Insulator Power Line Inspections"**, accepted to **F1000Research** on January 02, 2025. 
 
 ### Paper Abstract
 
