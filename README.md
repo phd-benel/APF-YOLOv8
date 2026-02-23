@@ -41,6 +41,10 @@ https://app.clear.ml/projects/0625a3d38e554e7a84e20e37b3240f4b/experiments/c4b91
 
 TODO
 
+### Visualization
+<img width="1713" height="1144" alt="image" src="https://github.com/user-attachments/assets/f9ea3d71-567e-426b-9091-f1d8c0d602fc" />
+
+
 ### Citation
 
 Aitelhaj R, Benelmostafa BE and Medromi H. APF-YOLOV8: Enhancing Multiscale Detection and Intra-Class Variance Handling for UAV-Based Insulator Power Line Inspections [version 2; peer review: 2 approved]. F1000Research 2025, 14:141 (https://doi.org/10.12688/f1000research.160650.2)
