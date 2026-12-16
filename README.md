@@ -202,7 +202,6 @@ For questions, suggestions, or research collaboration, please open an issue in t
 ### 研究论文与资源
 
 - **DOI：** https://doi.org/10.12688/f1000research.160650.2
-- **MPID 数据集：** https://github.com/phd-benel/MPID
 - **软件归档：** https://doi.org/10.5281/zenodo.14604484
 
 ### 关键词
