@@ -2,9 +2,11 @@
 
 **APF-YOLOv8** is an enhanced YOLOv8-based object detection model designed for **UAV-based power line inspection**. It addresses two major challenges in insulator detection: **multi-scale object detection** and **intra-class visual variations** caused by differences in insulator materials, appearance, scale, viewing angles, and environmental conditions.
 
-This repository provides the implementation associated with the research paper published in *F1000Research*.
 
-**Paper:** [APF-YOLOV8: Enhancing Multiscale Detection and Intra-Class Variance Handling for UAV-Based Insulator Power Line Inspections](https://doi.org/10.12688/f1000research.160650.2)
+\<p align="center">   \<a href="[https://doi.org/10.12688/f1000research.160650.2](https://doi.org/10.12688/f1000research.160650.2)">     \<img src="[https://img.shields.io/badge/Paper-F1000Research%202025-blue](https://img.shields.io/badge/Paper-F1000Research%202025-blue)" alt="F1000Research Paper">   \</a>   \<img src="[https://img.shields.io/badge/Framework-YOLOv8-orange](https://img.shields.io/badge/Framework-YOLOv8-orange)" alt="YOLOv8">   \<img src="[https://img.shields.io/badge/Task-Object%20Detection-green](https://img.shields.io/badge/Task-Object%20Detection-green)" alt="Object Detection">   \<img src="[https://img.shields.io/badge/Method-Adaptive%20Path%20Fusion-purple](https://img.shields.io/badge/Method-Adaptive%20Path%20Fusion-purple)" alt="Adaptive Path Fusion">   \<img src="[https://img.shields.io/badge/Module-AFAM-blueviolet](https://img.shields.io/badge/Module-AFAM-blueviolet)" alt="AFAM">   \<a href="[https://github.com/phd-benel/MPID](https://github.com/phd-benel/MPID)">     \<img src="[https://img.shields.io/badge/Dataset-MPID-orange](https://img.shields.io/badge/Dataset-MPID-orange)" alt="MPID Dataset">   \</a>   \<img src="[https://img.shields.io/badge/Application-UAV%20Inspection-lightgrey](https://img.shields.io/badge/Application-UAV%20Inspection-lightgrey)" alt="UAV Inspection">   \<img src="[https://img.shields.io/badge/License-CC%20BY%204.0-red](https://img.shields.io/badge/License-CC%20BY%204.0-red)" alt="License"> \</p>
+
+---
+
 
 ---
 
